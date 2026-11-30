@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Calorie Tracker",
+    "slug": "calorie-tracker",
+    "version": "1.0.6",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "calorietracker",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a meal photo to estimate its calories.",
+          "cameraPermission": "Take a meal photo to estimate its calories.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.calorietracker.app",
+      "versionCode": 7
+    }
+  }
+}
